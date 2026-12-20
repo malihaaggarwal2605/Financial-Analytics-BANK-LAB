@@ -1,5 +1,11 @@
 # BankLab | Indian bank stocks
 
+**Group 9 – Fraud Analytics project**
+**Team:** Maliha Aggarwal, Mansi Trivedi, Shubhi Dave and Aditi Jain
+**Mentor:** Dr. Neha Chabbra
+**Live app:** https://financial-analytics-group-9.streamlit.app
+
+
 RBL Bank gained **154.57%** over five years. Along the way, it fell **56.62%** from a previous peak. Combining it with Axis Bank reduced the worst drawdown to **33.70%** in a portfolio rebalanced daily to 40% RBL and 60% Axis.
 
 BankLab compares RBL Bank, IDFC First Bank, Axis Bank and HDFC Bank over one and five years ending 18 December 2026. Both windows include the same final year.
